@@ -1,3 +1,5 @@
+
+<img width="1024" height="1024" alt="_741ad283-b4e1-411b-aa1a-17eea4bde022" src="https://github.com/user-attachments/assets/ace5f475-2593-4c3b-99c4-8149de241d03" />
 Welcome to the Santoshi-Hacker-Bitcoin-Recovery wiki!
 My name is Richard Carol, and I am writing to share my positive experience with Santoshi Hacker Bitcoin Recovery.
 
